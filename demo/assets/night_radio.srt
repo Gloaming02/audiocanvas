@@ -1,0 +1,48 @@
+1
+00:00:00,000 --> 00:00:03,020
+Hi everyone, and welcome back to Night Radio.
+
+2
+00:00:03,980 --> 00:00:08,060
+I'm your host, and tonight's episode is a short and cozy one.
+
+3
+00:00:09,000 --> 00:00:12,980
+I want to tell you about a tiny tool that turns any sound into a video.
+
+4
+00:00:14,080 --> 00:00:16,100
+You give it an audio file and a picture.
+
+5
+00:00:17,220 --> 00:00:19,380
+It listens, writes the subtitles,
+
+6
+00:00:20,160 --> 00:00:22,880
+and paints these little glowing bars that dance along
+
+7
+00:00:22,880 --> 00:00:23,660
+with my voice.
+
+8
+00:00:24,700 --> 00:00:27,620
+It can even open and close my mouth while I talk.
+
+9
+00:00:28,940 --> 00:00:35,800
+Podcasts, audio books, radio dramas, sleepy rain sounds, or your favorite song.
+
+10
+00:00:36,800 --> 00:00:38,120
+It works for all of them.
+
+11
+00:00:39,140 --> 00:00:43,380
+So grab a warm drink, get comfortable, and thanks for listening.
+
+12
+00:00:44,420 --> 00:00:45,640
+See you next time.
+

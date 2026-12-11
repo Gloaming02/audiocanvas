@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audiocanvas"
+version = "0.1.0"
+description = "Turn an audio file into a finished video: picture, talking mouth, spectrum bars and subtitles, in one command."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "opencv-python>=4.7",
+    "Pillow>=9.4",
+]
+keywords = ["audio", "visualizer", "spectrum", "subtitles", "podcast", "ffmpeg", "lip-sync"]
+
+[project.urls]
+Homepage = "https://github.com/Gloaming02/audiocanvas"
+
+[project.optional-dependencies]
+transcribe = ["faster-whisper>=1.0"]
+openai = ["openai>=1.0"]
+
+[project.scripts]
+audiocanvas = "audiocanvas.cli:main"
+
+[tool.setuptools]
+packages = ["audiocanvas"]
